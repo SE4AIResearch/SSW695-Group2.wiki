@@ -28,6 +28,6 @@ completed this semester >>
 
 ## Assumptions
 
-## Project Board
+## [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
 ## Major Features
 ## Prototypes
