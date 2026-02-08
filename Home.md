@@ -28,6 +28,6 @@ completed this semester >>
 
 ## Assumptions
 
-# Project Board
-# Major Features
-# Prototypes
+## Project Board
+## Major Features
+## Prototypes
