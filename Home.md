@@ -25,8 +25,16 @@ completed this semester >>
 - UX Designer: Zeel
 - Requirements Engineer: Zeel
 ## Project Risks
+- GitHub API rate limits may restrict testing and automation
+- Incorrect rule configuration could lead to misassignment
+- Integration complexity with GitHub webhooks and permissions
+- Limited semester timeline may constrain feature depth
 
 ## Assumptions
+- Bug reports contain sufficient descriptive information
+- Team members have clearly defined skill areas
+- GitHub webhook events are reliably delivered
+- Manual overrides may be required for edge cases
 
 ## [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
 ## Major Features
