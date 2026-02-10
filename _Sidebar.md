@@ -4,6 +4,5 @@
 - [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
 
 # Requirements
-
 - [Major Features](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
 - [Prototypes](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Prototypes)
