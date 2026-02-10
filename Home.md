@@ -35,7 +35,3 @@ completed this semester >>
 - Team members have clearly defined skill areas
 - GitHub webhook events are reliably delivered
 - Manual overrides may be required for edge cases
-
-## [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
-## Major Features
-## Prototypes
