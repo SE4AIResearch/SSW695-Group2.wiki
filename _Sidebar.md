@@ -8,4 +8,4 @@
 - [Prototypes](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Prototypes)
 
 # Automation/DevOps
-- [Automation Overview]()
+- [Automation Overview](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Automation-Overview)
