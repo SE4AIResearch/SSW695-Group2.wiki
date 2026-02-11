@@ -19,9 +19,8 @@ The project follows an automated workflow:
 - Merging to main triggers CD deployment to the staging Kubernetes namespace (buma).
 - Deployment uses commit-SHA image tags and runs smoke tests.
 
-CI ensures code quality and test coverage.
-CD ensures staging always reflects the latest successful merge.
-
+**CI ensures code quality and test coverage.**  
+**CD ensures staging always reflects the latest successful merge.**
 
 ### Kubernetes & Deployment
 
