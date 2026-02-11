@@ -15,7 +15,7 @@ The vision of buma is to reduce manual bug triage effort while improving the spe
 - Epic 7: Demo hardening (tests, replay, “happy path” script)
 
 completed this semester >>
-## Roles
+### Roles
 - Project Lead: Emmanuel
 - Project Manager: Luis
 - Architect / Tech lead: Akshay
@@ -24,13 +24,13 @@ completed this semester >>
 - Test Engineer: Carlos
 - UX Designer: Zeel
 - Requirements Engineer: Zeel
-## Project Risks
+### Project Risks
 - GitHub API rate limits may restrict testing and automation
 - Incorrect rule configuration could lead to misassignment
 - Integration complexity with GitHub webhooks and permissions
 - Limited semester timeline may constrain feature depth
 
-## Assumptions
+### Assumptions
 - Bug reports contain sufficient descriptive information
 - Team members have clearly defined skill areas
 - GitHub webhook events are reliably delivered
