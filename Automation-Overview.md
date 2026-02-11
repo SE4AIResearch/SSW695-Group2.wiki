@@ -20,7 +20,6 @@ The project follows an automated workflow:
 - Deployment uses commit-SHA image tags and runs smoke tests.
 
 CI ensures code quality and test coverage.
-
 CD ensures staging always reflects the latest successful merge.
 
 
