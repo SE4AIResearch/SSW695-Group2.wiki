@@ -1,6 +1,6 @@
-### Automation Overview
+# Automation Overview
 
-# Architecture Summary
+### Architecture Summary
 
 The system consists of containerized services:
 -Ingest API – Handles GitHub webhooks and queues events
@@ -9,7 +9,7 @@ The system consists of containerized services:
 -PostgreSQL – Persistent storage
 -Queue (Redis/RabbitMQ) – Connects API and Worker
 
-# CI/CD Pipeline
+### CI/CD Pipeline
 The project follows an automated workflow:
 -Developers work inside a standardized devcontainer.
 -Pull Requests trigger CI (lint → codegen → tests).
@@ -20,13 +20,13 @@ CI ensures code quality and test coverage.
 CD ensures staging always reflects the latest successful merge.
 
 
-# Kubernetes & Deployment
+### Kubernetes & Deployment
 -Manifests managed using Kustomize (base + staging overlay).
 -Deployment runs on a homelab Kubernetes cluster.
 -CD uses a namespace-scoped deployer identity with least privilege.
 -Secrets are stored securely (GitHub Secrets & Kubernetes Secrets).
 
-# Staging Environment
+### Staging Environment
 -Single namespace (buma)
 -Minimal replicas/resources
 -Internal (LAN-only) access
