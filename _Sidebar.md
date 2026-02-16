@@ -38,7 +38,7 @@
 - [Demo Screenshots]
 
 # Risks & Assumptions
-- Risks & Assumptions Overview
+- [Risks & Assumptions Overview](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Project-Risks-&-Assumptions#project-risks--assumptions)
 
 # Requirements
 - [Major Features](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
