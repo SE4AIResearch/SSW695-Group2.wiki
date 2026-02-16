@@ -5,7 +5,7 @@
 - [Scope]()
 - [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
 
-#Architecture
+# Architecture
 - [System Context Diagram]
 - [Container Diagram]
 - [Component Diagram]
