@@ -1,44 +1,44 @@
 ### SSW695 – buma
 
 # Project Overview
-  - [Vision & Problem Statement](https://github.com/SE4AIResearch/SSW695-Group2/wiki)
-  - [Scope]()
-  - [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
+- [Vision & Problem Statement](https://github.com/SE4AIResearch/SSW695-Group2/wiki)
+- [Scope]()
+- [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
 
 #Architecture
-  - System Context Diagram
-  - Container Diagram
-  - Component Diagram
-  - Data Flow
+- [System Context Diagram]
+- [Container Diagram]
+- [Component Diagram]
+- [Data Flow]
 
 # Requirements
-  - User Requirements
-  - Non-Functional Requirements
+- [User Requirements]
+- [Non-Functional Requirements]
 
 # User Stories
-  - Sprint 1
-  - Sprint 2
-  - Sprint 3
-  - Sprint 4
+- [Sprint 1]
+- [Sprint 2]
+- [Sprint 3]
+- [Sprint 4]
 
 # Major Features
-  - Intake & Reliability
-  - Categorization & Priority
-  - Assignment Engine
-  - Audit Trail
-  - Dashboard
+- [Intake & Reliability]
+- [Categorization & Priority]
+- [Assignment Engine]
+- [Audit Trail]
+- [Dashboard]
 
 # Automation / DevOps
-  - CI/CD Overview
-  - Deployment Flow
-  - Environment Setup
+- [CI/CD Overview]
+- [Deployment Flow]
+- [Environment Setup]
 
 # Prototypes
-  - Early Design Drafts
-  - Demo Screenshots
+- [Early Design Drafts]
+- [Demo Screenshots]
 
 # Risks & Assumptions
-  - Risks & Assumptions Overview
+- Risks & Assumptions Overview
 # Requirements
 - [Major Features](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
 - [Prototypes](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Prototypes)
