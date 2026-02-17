@@ -12,8 +12,9 @@
 - [Data Flow]
 
 # Requirements
-- [User Requirements]
-- [Non-Functional Requirements]
+- [User Requirements](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Requirements)
+- [Non-Functional Requirements](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Requirements)
+- [Major Features](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
 
 # User Stories
 - [Sprint 1]
@@ -29,9 +30,9 @@
 - [Dashboard]
 
 # Automation / DevOps
-- [CI/CD Overview]
-- [Deployment Flow]
-- [Environment Setup]
+- [CI/CD Overview](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Automation-Overview)
+- [Deployment Flow](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Automation-Overview)
+- [Environment Setup](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Automation-Overview)
 
 # Prototypes
 - [Early Design Drafts]
@@ -39,10 +40,3 @@
 
 # Risks & Assumptions
 - [Risks & Assumptions Overview](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Project-Risks-&-Assumptions#project-risks--assumptions)
-
-# Requirements
-- [Major Features](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
-- [Prototypes](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Prototypes)
-
-# Automation/DevOps
-- [Automation Overview](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Automation-Overview)
