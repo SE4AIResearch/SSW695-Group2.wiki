@@ -23,11 +23,11 @@
 - [Sprint 4](https://github.com/SE4AIResearch/SSW695-Group2/wiki/User-Story)
 
 # Major Features
-- [Intake & Reliability]
-- [Categorization & Priority]
-- [Assignment Engine]
-- [Audit Trail]
-- [Dashboard]
+- [Intake & Reliability](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
+- [Categorization & Priority](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
+- [Assignment Engine](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
+- [Audit Trail](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
+- [Dashboard](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
 
 # Automation / DevOps
 - [CI/CD Overview](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Automation-Overview)
