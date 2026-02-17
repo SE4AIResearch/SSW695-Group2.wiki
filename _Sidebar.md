@@ -2,7 +2,7 @@
 
 # Project Overview
 - [Vision & Problem Statement](https://github.com/SE4AIResearch/SSW695-Group2/wiki)
-- [Scope](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Project-Scope#project-scope)
+- [Scope](https://github.com/SE4AIResearch/SSW695-Group2/wiki)
 - [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
 
 # Architecture
