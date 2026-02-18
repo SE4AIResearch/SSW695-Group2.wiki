@@ -38,7 +38,7 @@ The Forgot Password page helps users recover access to their account.
 ## 4. Admin Dashboard – User Management Page
 The Admin Dashboard provides an overview of all registered users in the system. It allows administrators to manage user accounts, monitor activity, and control user roles.
 
-**### Main Components:**
+### **Main Components:**
 * Search Bar
 * Add New User Button
 * Total Users Count
@@ -47,14 +47,14 @@ Displays detailed information about each user.
 * Status Indicator
 * Pagination Control
 
-**### Purpose:**
+### **Purpose:**
 This page helps administrators efficiently manage users, assign roles, and monitor account activity.
 ![Dashboard Page](./images/Dashboard_Page.png)
 
 ## 5. Home Page – Project Progress Dashboard
 The Home page provides a summary of project performance and bug tracking progress. It gives users a visual overview of system activity.
 
-**### Main Components:**
+### **Main Components:**
 * Search Bar
 * Bug Completion Section
 * Project Details Panel
