@@ -6,7 +6,7 @@ and workflow of the buma system before full implementation.
 ## Level - 1 Context Diagram of the buma system
 This diagram presents the system at the highest level of abstraction. The Intelligent Bug Triaging System is shown as a single black-box system interacting with external actors and platforms. GitHub is the primary external system that sends issue events and receives automated triage updates. Team leads interact with the system through the dashboard for configuration and analytics, while developers experience the system’s output directly in GitHub via labels, assignments, and explanation comments. This level focuses only on system boundaries and external relationships.
 
-![C4 Context Diagram](./images/L1_SystemContex-buma(MVP)-System%20Context(C4 L1).png)
+![C4 Context Diagram](./images/L1_SystemContex-buma(MVP)-System%20Context(C4%20L1).png)
 
 ## Level - 2 Container Diagram of the buma system
 The Container Diagram decomposes the system into its major deployable units. The Webhook Ingest / API Gateway handles inbound HTTP traffic, validates requests, and manages authentication and idempotency. A Redis queue decouples intake from processing to improve reliability and scalability. The Triage Worker performs eligibility checks, categorization, priority assignment, and GitHub patch operations. PostgreSQL stores configuration data, issue snapshots, and the auditable decision log. The Web Dashboard provides configuration and analytics through authenticated API access. This level highlights technology choices and container-level responsibilities.
