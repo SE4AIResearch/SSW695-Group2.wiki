@@ -6,10 +6,10 @@
 - [Project Board](https://github.com/orgs/SE4AIResearch/projects/5)
 
 # Architecture
-- [System Context Diagram]
-- [Container Diagram]
-- [Component Diagram]
-- [Data Flow]
+- [System Context Diagram](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Architecture)
+- [Container Diagram](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Architecture)
+- [Component Diagram](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Architecture)
+- [Data Flow](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Architecture)
 
 # Requirements
 - [User Requirements](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Requirements)
