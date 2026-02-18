@@ -35,8 +35,8 @@
 - [Environment Setup](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Automation-Overview)
 
 # Prototypes
-- [Early Design Drafts]
-- [Demo Screenshots]
+- [Early Design Drafts](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Prototypes)
+- [Demo Screenshots](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Prototypes)
 
 # Risks & Assumptions
 - [Risks & Assumptions Overview](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Project-Risks-&-Assumptions#project-risks--assumptions)
