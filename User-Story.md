@@ -1,67 +1,60 @@
-## Sprint 1 – Core Intake & Classification
+## **Sprint 1 – Foundations**
 
-**Goal:** Build the core automated triage pipeline.
+### **Goal: **
+Establish secure and reliable infrastructure for automated triage.
 
-### Stories Delivered
+### **Stories Delivered**
+* GitHub App setup and repository installation
+* Webhook endpoint implementation
+* Webhook signature validation
+* Idempotent delivery handling
+* Redis queue integration
+* PostgreSQL schema design (WebhookDelivery, IssueSnapshot, TriageDecision)
+* Worker skeleton implementation (queue consumer with logging)
 
-* Receive new bug issues via webhook
+### **Outcome:**
+A stable event-driven foundation that securely receives GitHub issue events, validates them, stores delivery records, and publishes them to a queue for asynchronous processing. The system is fully prepared for triage logic implementation in the next sprint.
 
+## **Sprint 2 – Core Triage Logic **
+
+### **Goal: **
+Implement automated rule-based issue classification.
+
+### **Planned Stories**
 * Identify eligible bug issues
-
 * Automatically categorize bug issues
-
 * Assign priority to bug issues
+* Persist triage decisions to audit log
+* Apply GitHub updates (labels/comments if included in M2 scope)
 
-* Store triage decision for audit
+### **Outcome:**
+A working backend triage engine that processes incoming issues and produces categorized and prioritized decisions stored in the audit log.
 
-### Outcome:
-A working backend pipeline that receives issues and produces categorized, prioritized triage decisions.
+## **Sprint 3 – Assignment & Dashboard**
+### **Goal: **
+Enable intelligent routing and system visibility.
 
-## Sprint 2 – Assignment & GitHub Integration
-
-**Goal:** Enable intelligent routing and GitHub actions.
-
-### Planned Stories
-
+### **Planned Stories**
 * Skill-based developer matching
-
 * Workload capacity evaluation
-
-* Automatic label application
-
-* Explanation comment posting
-
-### Outcome:
-Fully automated issue classification and assignment.
-
-## Sprint 3 – Dashboard & Visibility
-
-**Goal:** Provide transparency and monitoring.
-
-### Planned Stories
-
 * Triage history view
-
 * Workload visualization
-
 * Configuration panel for triage rules
 
-### Outcome:
-Web dashboard showing triage decisions and workload distribution.
+### **Outcome:**
+A web dashboard providing transparency into triage decisions and workload distribution, along with automated issue assignment.
 
-## Sprint 4 – Hardening & Demo Readiness
+## **Sprint 4 – Hardening & Demo Readiness**
 
-**Goal:** Stabilize and prepare for final demo.
+### **Goal: **
+Stabilize the system and prepare for final demonstration.
 
-### Planned Stories
-
+### **Planned Stories**
 * End-to-end demo script
-
 * Error handling improvements
-
+* Reliability hardening (retry validation, DLQ checks)
 * Performance validation
-
 * Documentation finalization
 
-### Outcome:
-Production-ready demonstration of automated triage system.
+### **Outcome:**
+A polished, reliable, and demo-ready automated triage system with measurable performance and clear documentatio
