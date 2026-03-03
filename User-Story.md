@@ -1,6 +1,6 @@
 ## **Sprint 1 – Foundations**
 
-### **Goal: **
+### **Goal:**
 Establish secure and reliable infrastructure for automated triage.
 
 ### **Stories Delivered**
@@ -15,9 +15,9 @@ Establish secure and reliable infrastructure for automated triage.
 ### **Outcome:**
 A stable event-driven foundation that securely receives GitHub issue events, validates them, stores delivery records, and publishes them to a queue for asynchronous processing. The system is fully prepared for triage logic implementation in the next sprint.
 
-## **Sprint 2 – Core Triage Logic **
+## **Sprint 2 – Core Triage Logic**
 
-### **Goal: **
+### **Goal:**
 Implement automated rule-based issue classification.
 
 ### **Planned Stories**
@@ -31,7 +31,7 @@ Implement automated rule-based issue classification.
 A working backend triage engine that processes incoming issues and produces categorized and prioritized decisions stored in the audit log.
 
 ## **Sprint 3 – Assignment & Dashboard**
-### **Goal: **
+### **Goal:**
 Enable intelligent routing and system visibility.
 
 ### **Planned Stories**
@@ -46,7 +46,7 @@ A web dashboard providing transparency into triage decisions and workload distri
 
 ## **Sprint 4 – Hardening & Demo Readiness**
 
-### **Goal: **
+### **Goal:**
 Stabilize the system and prepare for final demonstration.
 
 ### **Planned Stories**
