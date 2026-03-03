@@ -1,5 +1,6 @@
 ## Sprint 1
 * Sprint 1 Objectives
+
 The objective of Sprint 1 was to establish the secure event-driven foundation required for automated issue triage.
 
 This sprint focused on infrastructure rather than business logic.
