@@ -16,6 +16,8 @@
 - [Non-Functional Requirements](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Requirements)
 - [Major Features](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Major-Features)
 
+# Status
+-[Overview about each Sprint](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Status)
 # User Stories
 - [Sprint 1](https://github.com/SE4AIResearch/SSW695-Group2/wiki/User-Story)
 - [Sprint 2](https://github.com/SE4AIResearch/SSW695-Group2/wiki/User-Story)
