@@ -1,5 +1,5 @@
 ## Sprint 1
-* Sprint 1 Objectives
+### **Sprint 1 Objectives**
 
 The objective of Sprint 1 was to establish the secure event-driven foundation required for automated issue triage.
 
@@ -15,7 +15,8 @@ Key goals included:
 Implement worker skeleton
 
 Sprint 1 prepared the system to reliably receive and process GitHub issue events asynchronously.
-* Mid Sprint 1 Status
-* End Sprint 1 Status
+
+### **Mid Sprint 1 Status**
+### **End Sprint 1 Status**
 
 
