@@ -20,12 +20,12 @@ Sprint 2 focuses on business logic and automation of classification.
 ### Key Features Progress
 | Feature | Status | % Complete |
 |---------|--------|------------|
-| Worker BRPOP Consumer | Completed | 100% |
-| run_once()/run_forever | In Progress | 60% |
-| Graceful Shutdown (asyncio.Event) | In Progress | 50% |
-| Fully Async Worker | In Progress | 70% |
-| EventProcessorService Skeleton | Completed | 100% |
-| Rule-based Triage Phase 1 | In Progress | 40% |
+| Worker BRPOP Consumer (DD-14) | In Progress | 80% |
+| run_once()/run_forever Control Loop (DD-15) | In Progress | 60% |
+| Graceful Shutdown with asyncio.Event (DD-16) | In Progress | 50% |
+| Fully Asynchronous Worker (DD-17) | In Progress | 70% |
+| EventProcessorService Skeleton (DD-18) | In Progress | 60% |
+| Planned Triage Phases (Phase 1–6) | In Progress | 40% |
 
 ### Team Goals Next Week
 - Complete consumer loop testing
