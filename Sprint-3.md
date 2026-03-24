@@ -1,1 +1,16 @@
-# Sprint 3
+###  Sprint 3
+
+## Sprint 3 Overview
+Sprint 3 focuses on building the dashboard and making the system easy to use and understand. In this sprint, we will show the triage results to users and allow basic configuration.
+
+This sprint builds on Sprint 2, where the full triage logic is already working. Now, we will focus on visibility, user interaction, and simple controls.
+
+### Key goals include:
+* Show triage history in the dashboard
+* Display issue details like category, priority, and assignee
+* Add workload view to see developer assignments
+* Create configuration panel (developers, skills, capacity)
+* Improve system usability and clarity
+* Connect dashboard with backend APIs
+
+By the end of Sprint 3, users should be able to see what the system is doing and understand all triage decisions clearly.
