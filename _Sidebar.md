@@ -27,6 +27,11 @@
 * [Mid of Sprint 2](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Sprint-2)
 * [End of Sprint 2](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Sprint-2)
 
+**Sprint 3**
+* [Sprint 3 Objectives](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Sprint-3)
+* [Mid of Sprint 3](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Sprint-3)
+* [End of Sprint 3](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Sprint-3)
+
 # User Stories
 - [Sprint 1](https://github.com/SE4AIResearch/SSW695-Group2/wiki/User-Story)
 - [Sprint 2](https://github.com/SE4AIResearch/SSW695-Group2/wiki/User-Story)
