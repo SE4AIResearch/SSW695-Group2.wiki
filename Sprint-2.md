@@ -50,7 +50,6 @@ Progress aligns with design decisions DD-14 to DD-18. Worker queue handling and 
 | Fully Asynchronous Worker | Completed | 100% |
 | EventProcessorService | Completed | 100% |
 | Bug Eligibility Detection | Completed | 100% |
-| Bug Eligibility Detection | Completed | 100% |
 | Priority Assignment Logic | Completed | 100% |
 | Triage Decision Storage | Completed | 100% |
 
