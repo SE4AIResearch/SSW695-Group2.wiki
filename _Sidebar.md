@@ -11,6 +11,10 @@
 - [Component Diagram](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Architecture)
 - [Data Flow](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Architecture)
 
+# Architecture, Design & Triage Workflow
+- [Worker Design]()
+- [Current-state-worker-triage]()
+
 # Requirements
 - [User Requirements](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Requirements)
 - [Non-Functional Requirements](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Requirements)
