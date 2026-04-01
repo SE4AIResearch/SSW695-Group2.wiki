@@ -14,3 +14,8 @@ This sprint builds on Sprint 2, where the full triage logic is already working. 
 * Connect dashboard with backend APIs
 
 By the end of Sprint 3, users should be able to see what the system is doing and understand all triage decisions clearly.
+
+### Mid Sprint status:
+* Work is in progress for Sprint 3. The dashboard setup has started, and basic UI structure is ready. Backend integration for showing triage data is being tested.
+* GitHub update functionality is also implemented, and the system is now able to apply labels, assign developers, and post comments automatically.
+* Overall progress is on track, and the team is continuing to improve dashboard features and system visibility.
