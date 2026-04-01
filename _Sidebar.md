@@ -14,7 +14,7 @@
 # Architecture, Design & Triage Workflow
 - [Worker Design](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Worker-Design)
 - [Current state worker triage](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Current-state-worker-triage)
-- [Complete triage State]()
+- [Complete triage State](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Complete-triage-state)
 
 # Requirements
 - [User Requirements](https://github.com/SE4AIResearch/SSW695-Group2/wiki/Requirements)
