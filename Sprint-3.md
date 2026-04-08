@@ -21,19 +21,19 @@ By the end of Sprint 3, users should be able to see what the system is doing and
 * Overall progress is on track, and the team is continuing to improve dashboard features and system visibility.
 
 ### End Sprint status:
-## Work Completed
+### Work Completed
 * Added RepoConfig and DeveloperProfile schemas
 * Created schemas for triage and worker
 * Developed API routes for repo config, developer profile, and observability
 * Wrote test scripts for RepoConfig and DeveloperProfile
 * Updated smoke tests to include API testing
 
-## Issues
+### Issues
 * Frontend could not connect to backend
 * Data was not loading in UI
 * Integration is not complete
 
-## Current Status
+### Current Status
 * Backend APIs are ready
 * Frontend UI screens are ready
 * Integration between frontend and backend is pending
