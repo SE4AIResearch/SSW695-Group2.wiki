@@ -37,12 +37,12 @@ Enable intelligent routing and system visibility.
 ### **Planned Stories**
 * Skill-based developer matching
 * Workload capacity evaluation
-* Triage history view
 * Workload visualization
+* Triage history view
 * Configuration panel for triage rules
 
 ### **Outcome:**
-A web dashboard providing transparency into triage decisions and workload distribution, along with automated issue assignment.
+The team worked on backend improvements, API development, and testing. Start web dashboard providing transparency into triage decisions and workload distribution, along with automated issue assignment.
 
 ## **Sprint 4 – Hardening & Demo Readiness**
 
@@ -50,11 +50,14 @@ A web dashboard providing transparency into triage decisions and workload distri
 Stabilize the system and prepare for final demonstration.
 
 ### **Planned Stories**
+* Triage history view
+* Skill-based developer matching
+* Workload capacity evaluation
+* Workload visualization
 * End-to-end demo script
 * Error handling improvements
 * Reliability hardening (retry validation, DLQ checks)
-* Performance validation
 * Documentation finalization
 
 ### **Outcome:**
-A polished, reliable, and demo-ready automated triage system with measurable performance and clear documentatio
+A fully working system where GitHub issues are automatically processed, categorized, prioritized, and displayed in the dashboard for review. A polished, reliable, and demo-ready automated triage system with measurable performance and clear documentation.
