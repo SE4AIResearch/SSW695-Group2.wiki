@@ -49,6 +49,7 @@ System works end-to-end and dashboard shows real data.
 
 ## End Sprint status:
 **Date: April 21, 2026**
+
 **Current Status: 🟢 GREEN**
 
 ### What Got Done
