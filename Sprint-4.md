@@ -48,44 +48,29 @@ System works end-to-end and dashboard shows real data.
 * Fix remaining UI bugs
 
 ## End Sprint status:
-== Sprint 4 - End ==
-'''Date:''' April 21, 2026
+**Date: April 21, 2026**
+**Current Status: 🟢 GREEN**
 
-=== Summary ===
-Sprint 4 is completed successfully. All planned features are done and the system is fully working.
-
-=== What Was Completed ===
-* Fixed all frontend and backend integration issues from Sprint 3
+### What Got Done
+* Fixed all remaining frontend and backend issues from Sprint 3
 * Dashboard now shows both open and closed issues
 * For closed issues, the assigned developer who worked on it is also visible
-* All pages are connected to the backend and showing real data
-* Full end-to-end flow is tested and working
-* Deployment is done successfully — system is running on staging without any issues
-* Final demo is prepared and documentation is updated
+* Full end-to-end flow tested and working — from GitHub issue creation to dashboard display
+* Deployment done successfully — system is live on staging and running fine
+* Final demo prepared and documentation updated
 
-=== Feature Status ===
-{| class="wikitable"
-|-
-! Feature !! Status !! Completion
-|-
-| Frontend–Backend Integration || Done || 100%
-|-
-| Open and Closed Issues View || Done || 100%
-|-
-| Assignee Info on Closed Issues || Done || 100%
-|-
-| Dashboard Real-Time Data || Done || 100%
-|-
-| Team Members Page || Done || 100%
-|-
-| Repository Setup Page || Done || 100%
-|-
-| End-to-End Testing || Done || 100%
-|-
-| Deployment || Done || 100%
-|-
-| Final Demo Preparation || Done || 100%
-|}
+### Quick Stats
+| Feature | Status |
+|---|---|
+| Frontend–Backend Integration | ✅ Done |
+| Dashboard Live Data | ✅ Done |
+| Open and Closed Issues View | ✅ Done |
+| Assignee Info on Closed Issues | ✅ Done |
+| Repository Setup Page | ✅ Done |
+| Team Members CRUD | ✅ Done |
+| End-to-End Testing | ✅ Done |
+| Deployment | ✅ Done |
+| Final Demo Preparation | ✅ Done |
 
-=== Overall Status ===
-'''GREEN''' — Sprint 4 completed on time. No blockers. System is live and ready for final demo.
+### Overall
+Sprint 4 completed on time with no blockers. System is fully working and ready for the final demo.
